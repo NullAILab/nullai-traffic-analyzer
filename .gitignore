@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.pytest_cache/
+
+# PCAP files (may be large or sensitive)
+*.pcap
+*.pcapng
+*.cap
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
